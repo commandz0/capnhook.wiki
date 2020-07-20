@@ -1,4 +1,4 @@
-Registered Hook IDs
+# Registered Hook IDs
 Feel free to edit the page and reserve a range of 256 hooks for your program.
 
 - 0x000000 - 0x0000FF - Reserved for internal use

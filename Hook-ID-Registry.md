@@ -9,4 +9,5 @@ Feel free to edit the page and reserve a range of 256 hooks for your program.
 - 0x000200 - 0x0002FF - Cesium
 - 0x000300 - 0x0003FF - capnhook example programs
   - 0x000300 - 0x000300 - String ops menu example
+- 0x000400 - 0x0004FF - VYSION
 - 0xFF0000 - 0xFFFFFF - Reserved for testing - you may use these to test hooks, but do not use them in production.

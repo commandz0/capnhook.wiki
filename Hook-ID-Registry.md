@@ -11,5 +11,6 @@ Feel free to edit the page and reserve a range of 256 hooks for your program.
   - 0x000300 - 0x000300 - String ops menu example
 - 0x000400 - 0x0004FF - VYSION
 - 0x000500 - 0x0005FF - Xenon
+- 0x000600 - 0x0006FF - acagliano's networking stuff (and related)
 - 0x695000 - 0x6950FF - **iP**hoenix's hitherto unreleased programs.
 - 0xFF0000 - 0xFFFFFF - Reserved for testing - you may use these to test hooks, but do not use them in production.

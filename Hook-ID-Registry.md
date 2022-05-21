@@ -15,5 +15,8 @@ Feel free to edit the page and reserve a range of 256 hooks for your program.
 - `0x000700 - 0x0007FF` - IndiumCE
 - `0x000800 - 0x0008FF` - xLIB CE
 - `0x000900 - 0x0009FF` - commandz's yet unnamed unit thing
+  - `0x000900` - Parser hook
+  - `0x000901` - Homescreen hook
+  - `0x000910` - Comma hook
 - `0x695000 - 0x6950FF` - **iP**hoenix's hitherto unreleased programs.
 - `0xFF0000 - 0xFFFFFF` - Reserved for testing - you may use these to test hooks, but do not use them in production.

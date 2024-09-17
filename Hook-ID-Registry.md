@@ -18,5 +18,6 @@ Feel free to edit the page and reserve a range of 256 hooks for your program.
   - `0x000900` - Parser hook
   - `0x000901` - Homescreen hook
   - `0x000910` - Comma hook
+- `0x001000 - 0x0010FF` - CATboardBETA's Shell
 - `0x695000 - 0x6950FF` - **iP**hoenix's hitherto unreleased programs.
 - `0xFF0000 - 0xFFFFFF` - Reserved for testing - you may use these to test hooks, but do not use them in production.
